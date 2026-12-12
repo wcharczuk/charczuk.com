@@ -1,24 +1,9 @@
 charczuk.com
 ============
 
-This is my personal photoblog. It is a series of photos I've taken, with some basic tagging and metadata.
+A static landing page. Everything in `static/` is served as-is.
 
-# Building
+- `make run` serves it locally at http://localhost:8000
+- Pushing to `master` deploys it to S3 and invalidates CloudFront
 
-Make sure you have `blogctl` installed:
-
-```bash
-> go get -u github.com/wcharczuk/blogctl
-```
-
-Then you can build the site with:
-
-```bash
-> blogctl build
-```
-
-And serve a local copy with
-
-```bash
-> blogctl server
-```
+This used to be a photoblog; the photos are in the git history, up to `9ce282a`.
